@@ -1,0 +1,5 @@
+[gd_scene load_steps=2 format=3 uid="uid://bqlgcnwsqlpvn"]
+
+[ext_resource type="PackedScene" uid="uid://chkmijetqbrq2" path="res://penguin2(4).glb" id="1_wse81"]
+
+[node name="penguin2(4)" instance=ExtResource("1_wse81")]

@@ -1,0 +1,21 @@
+[gd_scene load_steps=4 format=3 uid="uid://cl7nsyg5itns5"]
+
+[ext_resource type="Script" uid="uid://b42sch4td7j05" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="PackedScene" uid="uid://btq32sxk5li3y" path="res://penguin2NewActions.glb" id="2_onrkg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_onrkg"]
+radius = 0.175
+height = 0.5
+
+[node name="Player" type="CharacterBody3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4240503, 0)
+script = ExtResource("1_onrkg")
+
+[node name="Pivot" type="Node3D" parent="."]
+
+[node name="penguin2NewActions" parent="Pivot" instance=ExtResource("2_onrkg")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, -1.1830485, 0)
+shape = SubResource("CapsuleShape3D_onrkg")
+debug_color = Color(0.88101965, 0.2789597, 0.4950906, 0.41960785)

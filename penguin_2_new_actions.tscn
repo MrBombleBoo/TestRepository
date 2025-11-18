@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3 uid="uid://duij5qlvxaqgr"]
+
+[ext_resource type="PackedScene" uid="uid://btq32sxk5li3y" path="res://penguin2NewActions.glb" id="1_jhacy"]
+
+[node name="penguin2NewActions" instance=ExtResource("1_jhacy")]
+
+[node name="Skeleton3D" parent="Armature" index="0"]
+bones/14/position = Vector3(0.3351883, -0.4857258, 0.25419727)
+bones/14/rotation = Quaternion(0.30400875, 0.7789807, 0.5391536, -0.10040571)
+bones/16/position = Vector3(-0.34600332, -0.4813805, 0.2478946)
+
+[node name="AnimationPlayer" parent="." index="4"]
+autoplay = "Walking"
